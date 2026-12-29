@@ -4,8 +4,17 @@ function check(condition, message) {
 }
 const find = selector => document.querySelector(selector)
 async function until(condition, message, limit=200) {
-    for (let i = 0; i < limit; i++) {
+    // An occluded WebView may throttle a 40 ms timer to one second.
+    // Preserve the intended wall-clock budget and report which step failed.
+    const started = performance.now()
+    let nextReport = 15000
+    while (performance.now() - started <= limit * 40) {
         if (condition()) return
+        if (performance.now() - started >= nextReport) {
+            console.info('测试等待', message, document.visibilityState,
+                find('dialog[open]')?.textContent?.slice(0, 150) || find('#notice')?.textContent || '')
+            nextReport += 15000
+        }
         await new Promise(done => setTimeout(done, 40))
     }
     throw Error(message + ' ' + (find('dialog[open]')?.textContent || find('#notice')?.textContent || ''))
@@ -155,6 +164,7 @@ if (!fixture) {
         // Metadata admission can wait up to 75 s for a real pressure
         // warning. The default UI wait (8 s) expires before the 15 s gate.
         await until(card, '导入后未找到书籍',1950)
+        console.info('导入完成，检查本机排版进度')
     }
     check(card(), '重启后书架未读回导入的书籍')
     check(ShuWorker.available,'未注册 PDFKit 识别插件')

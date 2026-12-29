@@ -66,9 +66,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         #if SMOKE
         // WebKit suspends requestAnimationFrame in hidden windows. PDF.js
         // needs a live canvas. Keep the test window unobtrusive and non-key.
-        window.alphaValue = 0.02
+        window.alphaValue = 0.12
         window.ignoresMouseEvents = true
-        window.orderFront(nil)
+        window.orderFrontRegardless()
         #else
         configureMenus()
         window.setFrameAutosaveName("ShuyuReader")
