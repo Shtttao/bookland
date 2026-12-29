@@ -1,0 +1,9 @@
+Bookland (书屿)
+Copyright 2026 Bookland contributors
+
+The application bundles PDF.js (Mozilla and contributors, Apache-2.0),
+JSZip (Stuart Knightley and contributors, MIT option), Lucide icons
+(Lucide and Feather contributors, ISC and MIT), and support resources
+shipped with pdfjs-dist. Original third-party license notices are embedded
+during the build and available in 使用帮助 → 开源许可 in the reader.
+See reader/package-lock.json for pinned package versions.

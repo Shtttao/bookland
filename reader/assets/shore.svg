@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="344" viewBox="0 0 1320 344" preserveAspectRatio="xMaxYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7f3eb"/><stop offset="56%" stop-color="#f4ecdf"/><stop offset="100%" stop-color="#eee1cd"/></linearGradient>
+  <radialGradient id="dusk" cx="77%" cy="34%" r="38%"><stop offset="0%" stop-color="#efbd8a" stop-opacity=".28"/><stop offset="54%" stop-color="#e9cfa8" stop-opacity=".11"/><stop offset="100%" stop-color="#f4ecdf" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sunWash" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#e8a165" stop-opacity=".35"/><stop offset="68%" stop-color="#e8a165" stop-opacity=".26"/><stop offset="100%" stop-color="#e8a165" stop-opacity="0"/></radialGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ece3d4" stop-opacity=".68"/><stop offset="100%" stop-color="#ddd1bf" stop-opacity=".84"/></linearGradient>
+  <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f5f0e6"/><stop offset="38%" stop-color="#f5f0e6" stop-opacity=".95"/><stop offset="72%" stop-color="#f5f0e6" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ridgeFar" x1="0" y1="0" x2=".3" y2="1"><stop offset="0%" stop-color="#e2d6c3" stop-opacity=".62"/><stop offset="100%" stop-color="#ece3d3" stop-opacity=".32"/></linearGradient>
+  <linearGradient id="ridgeMid" x1="0" y1="0" x2=".2" y2="1"><stop offset="0%" stop-color="#d5c8b3" stop-opacity=".56"/><stop offset="100%" stop-color="#e4d9c6" stop-opacity=".34"/></linearGradient>
+  <linearGradient id="islandNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#cdbfa9" stop-opacity=".78"/><stop offset="100%" stop-color="#b9a88f" stop-opacity=".88"/></linearGradient>
+</defs>
+<rect width="1320" height="344" fill="url(#sky)"/>
+<rect width="1320" height="344" fill="url(#dusk)"/>
+<circle cx="1018" cy="116" r="64" fill="url(#sunWash)"/>
+<circle cx="1018" cy="116" r="44" fill="#e8a165" opacity=".35"/>
+<path d="M890 108h140M968 124h108M1044 88h110" stroke="#fff9ee" stroke-width="2" stroke-linecap="round" opacity=".46"/>
+<path fill="url(#ridgeFar)" d="M460 226Q640 148 805 182Q965 138 1120 176Q1230 148 1320 132V256H460Z"/>
+<path fill="url(#ridgeMid)" d="M620 236Q780 178 935 204Q1080 162 1215 188Q1270 174 1320 164V262H620Z"/>
+<rect y="230" width="1320" height="114" fill="url(#water)"/>
+<path fill="url(#islandNear)" d="M1015 246Q1105 204 1190 218Q1260 184 1320 178V268H1015Z"/>
+<path d="M970 250h88M992 260h62M982 271h74M1006 282h42M1014 294h28" stroke="#fff7e6" stroke-width="2.4" stroke-linecap="round" opacity=".64"/>
+<path d="M800 258h110M850 278h68M1110 274h86M910 302h56" stroke="#f7f0e2" stroke-width="1.5" stroke-linecap="round" opacity=".54"/>
+<g transform="translate(918 264)" opacity=".58">
+  <path d="M-30-3Q-2 1 28-4L19 3H-23Z" fill="#7d6954"/>
+  <path d="M-2-3L-2-42 16-6Z" fill="#fff8ec"/>
+  <path d="M-5-34L-19-5-5-5Z" fill="#d3966a"/>
+</g>
+<path d="M812 96Q820 93 824 99Q829 94 837 96" fill="none" stroke="#968775" stroke-width="1.3" stroke-linecap="round" opacity=".42"/>
+<path d="M846 82Q852 80 855 85Q859 81 865 82" fill="none" stroke="#968775" stroke-width="1.15" stroke-linecap="round" opacity=".32"/>
+<rect width="1320" height="344" fill="url(#mist)"/>
+</svg>

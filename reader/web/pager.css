@@ -1,0 +1,24 @@
+#viewport.paged{overflow:hidden;touch-action:pan-y pinch-zoom}
+#viewport.paged #paper{height:100%;width:min(35em,740px,88%);padding:calc(var(--bar-h) + 4px) 0 calc(var(--foot-h) + 2px);display:flex;flex-direction:column}
+#viewport.paged .paper-label{position:relative;flex:none;align-items:center;gap:12px;margin:0 0 clamp(14px,2.2vh,22px);padding-bottom:0;user-select:none;-webkit-user-select:none}
+#viewport.paged .paper-label>span:first-child{flex:1}
+#screenCount{font-variant-numeric:tabular-nums}
+#viewport.paged #screenCount{position:absolute;right:0;top:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;white-space:nowrap}
+#viewport.paged .screen-stage{flex:1;min-height:0;position:relative;overflow:hidden}
+#viewport.paged .screen-body{height:100%;overflow:hidden}
+#viewport.paged .screen-ghost{position:absolute;inset:0;pointer-events:none;user-select:none;-webkit-user-select:none}
+#viewport.paged p{margin:0;text-indent:2em}
+#viewport.paged p+p{margin-top:.85em}
+#viewport.paged p.heading,#viewport.paged p.continued{text-indent:0}
+/* Both desktop hosts measure and display these very same line boxes. Keep
+   browser-specific paragraph balancing and automatic CJK spacing out of
+   the page-break decision. The underlying source string stays untouched. */
+#reader[data-desktop-type] #paper.reflow{line-height:var(--page-line)}
+#reader[data-desktop-type] #paper.reflow p{
+  text-wrap:wrap;text-autospace:no-autospace;text-spacing-trim:space-all;
+  font-kerning:none;font-variant-ligatures:none
+}
+#reader[data-desktop-type] #paper.reflow p+p{margin-top:var(--page-gap)}
+#reader[data-desktop-type] #paper.reflow p.heading{font-size:var(--title-size);line-height:var(--title-line)}
+#viewport.paged .paper-label{line-height:17px;margin-bottom:round(nearest,clamp(14px,2.2vh,22px),1px)}
+#viewport.paged #paper{width:round(down,min(35em,740px,88%),1px)}

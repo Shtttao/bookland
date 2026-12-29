@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src data: blob:; worker-src blob:; font-src data: blob:; connect-src blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Bookland · 本地阅读</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="library">
+  <aside id="rail">
+    <div class="brand">MARK_SVG<span>书屿</span></div>
+    <nav id="navigation" aria-label="书库"></nav>
+    <div class="rail-bottom">
+      <button data-act="bookQueue" hidden><i data-icon="ScanText"></i> 整书任务<span id="agentCount"></span></button>
+      <button data-act="aiSettings" hidden><i data-icon="Sparkles"></i> AI 插件<span id="aiProvider"></span></button>
+      <button data-act="backup"><i data-icon="FileArchive"></i> 书架备份</button>
+      <button data-act="preferences"><i data-icon="Settings"></i> 阅读设置</button>
+      <button data-act="help"><i data-icon="CircleHelp"></i> 使用帮助</button>
+      <div class="offline"><i data-icon="HardDrive"></i><span id="space">本机存储</span></div>
+    </div>
+  </aside>
+  <div class="veil" data-act="nav"></div>
+  <main id="home">
+    <header id="bar">
+      <button class="square mobile" data-act="nav" aria-label="展开导航" aria-controls="rail" aria-expanded="false"><i data-icon="Menu"></i></button>
+      <label class="search"><i data-icon="Search"></i><input id="query" type="search" placeholder="搜索书名、作者" aria-label="搜索书名、作者"><kbd>⌘ K</kbd></label>
+      <div class="fill"></div>
+      <button class="secondary topZip" data-act="zip"><i data-icon="ArchiveRestore"></i>导入书架</button>
+      <button class="secondary" id="shelfImport" data-act="shelfPDF" title="只添加 PDF，不自动识别整本书。可稍后从整书任务启动。" hidden><i data-icon="HardDrive"></i>仅入库</button>
+      <button class="secondary" id="localImport" data-act="localPDF" title="这次导入只在本机排版" hidden><i data-icon="CloudOff"></i>仅本机</button>
+      <button class="primary" data-act="pdf"><i data-icon="Plus"></i>导入 PDF</button>
+    </header>
+    <div id="content" aria-live="polite"></div>
+  </main>
+</div>
+<div id="reader" hidden></div>
+<dialog id="dialog"></dialog>
+<div id="notice" role="status" hidden></div>
+<div id="wait" hidden><div><div class="spin"></div><b id="job">正在打开书架</b><span id="jobDetail"></span></div></div>
+<input type="file" id="pdfInput" multiple accept=".pdf,application/pdf" hidden>
+<input type="file" id="zipInput" accept=".zip,application/zip,application/x-zip-compressed" hidden>
+<!--CODE-->
+</body></html>

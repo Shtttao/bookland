@@ -1,0 +1,20 @@
+{
+  "name": "bookland-mac",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.cjs adapters/*.test.cjs",
+    "test:agents": "node --test adapters/*.test.cjs"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "5.6.205",
+    "lucide": "1.8.0",
+    "jszip": "3.10.1",
+    "playwright": "1.62.1"
+  }
+}
